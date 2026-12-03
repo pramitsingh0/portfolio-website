@@ -1,8 +1,16 @@
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import babel from "@rolldown/plugin-babel";
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv, type PreviewServer } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
+import { createGiftMiddleware } from "./keepsake/local.mjs";
+
+function mountGift(server: Pick<PreviewServer, "middlewares">) {
+  const settings = loadEnv("gift", process.cwd(), "GIFT_");
+  if (settings.GIFT_PATH) {
+    server.middlewares.use(createGiftMiddleware(settings));
+  }
+}
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -23,6 +31,11 @@ export default defineConfig({
     },
   },
   plugins: [
+    {
+      name: "local-anniversary-page",
+      configureServer: mountGift,
+      configurePreviewServer: mountGift,
+    },
     react(),
     babel({ presets: [reactCompilerPreset()] }),
     tailwindcss(),

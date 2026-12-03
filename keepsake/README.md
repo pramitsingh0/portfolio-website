@@ -20,7 +20,7 @@ An example album entry:
 
 ## Preview
 
-Run `pnpm preview:gift` and open the localhost URL it prints. This runs the same request handler as production. Set `PORT` to use another port. A normal `pnpm dev` opens the portfolio.
+Run `pnpm dev` and append the private path to the local portfolio URL. The homepage and gift share the same local server. The gift also works with `pnpm preview` after a build. For a standalone loopback preview, run `pnpm preview:gift` and open the URL it prints. All three use the production password handler.
 
 ## Deploy to the existing Netlify site
 
