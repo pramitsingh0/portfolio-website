@@ -17,6 +17,33 @@
       <circle cx="20.7" cy="19" r="2.1"/><path d="M19 29q-1 4-4 7"/>
     </g>
   </symbol>
+  <symbol id="blossom" viewBox="-12 -12 24 24">
+    <path fill="currentColor" d="M0-2C-7-11-2-14 1-9L2-3C6-12 12-9 9-5L4-1C14-2 14 4 9 5L3 3C7 11 2 14 0 9L-1 4C-7 12-12 8-8 4L-4 1C-14 1-13-5-8-5Z"/>
+    <circle r="2" fill="#dbc18a"/>
+  </symbol>
+  <symbol id="sprig" viewBox="0 0 120 145">
+    <g fill="none" stroke="#8b7952" stroke-width="1.25" stroke-linecap="round">
+      <path d="M11 140Q49 101 91 16M30 118Q39 100 32 82M42 101Q63 96 77 78M51 86Q49 65 38 54M65 61Q80 56 91 42M74 48Q69 34 61 25M51 88Q85 84 103 66"/>
+    </g>
+    <g fill="#828061">
+      <path d="M28 120Q12 111 16 99Q29 104 28 120ZM41 103Q57 99 62 90Q48 91 41 103ZM58 74Q49 62 54 53Q60 58 58 74ZM74 49Q84 46 87 36Q78 38 74 49Z"/>
+      <path fill="#aaa180" d="M37 103Q29 97 26 91Q35 92 37 103ZM70 81Q83 79 86 73Q75 74 70 81Z"/>
+    </g>
+    <g color="#973e56">
+      <use href="#blossom" x="25" y="73" width="17" height="17"/>
+      <use href="#blossom" x="76" y="4" width="27" height="27"/>
+      <use href="#blossom" x="58" y="48" width="14" height="14"/>
+    </g>
+    <g color="#c77c80">
+      <use href="#blossom" x="26" y="42" width="24" height="24"/>
+      <use href="#blossom" x="82" y="32" width="19" height="19"/>
+      <use href="#blossom" x="67" y="67" width="21" height="21"/>
+    </g>
+    <g color="#bd9350">
+      <use href="#blossom" x="54" y="18" width="15" height="15"/>
+      <use href="#blossom" x="96" y="58" width="16" height="16"/>
+    </g>
+  </symbol>
 </defs></svg>
 <main>
   <section id="greeting" class="center-stage" aria-labelledby="title">
@@ -26,7 +53,9 @@
         <span class="envelope" aria-hidden="true">
           <span class="insert"><img id="peek" alt=""></span>
           <span class="pocket"></span><span class="flap"></span>
+          <svg class="envelope-sprig" viewBox="0 0 120 145"><use href="#sprig"/></svg>
           <span class="seal"><svg viewBox="0 0 40 40"><use href="#flower"/></svg></span>
+          <span class="petals"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
         </span>
         <span class="open-label">Open your gift <span aria-hidden="true">→</span></span>
       </button>
@@ -51,7 +80,7 @@
   <section id="letter" class="letter-stage" aria-label="Your letter" tabindex="-1" hidden>
     <article class="stationery letter-paper">
       <div id="letter-text"></div>
-      <svg class="letter-flower" aria-hidden="true" viewBox="0 0 40 40"><use href="#flower"/></svg>
+      <svg class="letter-sprig" aria-hidden="true" viewBox="0 0 120 145"><use href="#sprig"/></svg>
       <button type="button" id="back" class="text-button" hidden><span aria-hidden="true">←</span> Back to photos</button>
     </article>
   </section>
