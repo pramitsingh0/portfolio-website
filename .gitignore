@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+/.superpowers/
+/.netlify/
+/src/assets/us-images/
 
 # Editor directories and files
 .vscode/*

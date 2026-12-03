@@ -4,3 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+[functions]
+  directory = "keepsake-functions.local"
+  node_bundler = "esbuild"
+  included_files = ["keepsake/ui/**", "keepsake-private.local/letter.txt", "keepsake-private.local/album.json", "keepsake-private.local/*.webp"]

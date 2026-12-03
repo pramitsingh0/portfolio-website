@@ -6,6 +6,22 @@ import path from "node:path";
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+    fs: {
+      deny: [
+        ".env",
+        ".env.*",
+        "*.{crt,pem,key,p12,pfx,cer,der}",
+        ".npmrc",
+        ".yarnrc.yml",
+        "**/.git/**",
+        "**/keepsake-private.local/**",
+        "**/keepsake-functions.local/**",
+        "**/.netlify/**",
+        "**/src/assets/us-images/**",
+      ],
+    },
+  },
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),

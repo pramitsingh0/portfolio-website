@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="same-origin">
+  <title>Private page</title>
+  <link rel="stylesheet" href="{{BASE}}/style.css">
+</head>
+<body>
+  <main class="center-stage">
+    <form class="stationery lock" method="post" action="{{BASE}}/unlock">
+      <svg class="key" viewBox="0 0 72 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="17" cy="20" r="10"/><circle cx="17" cy="20" r="6.5"/>
+        <path d="M27 19h33v4h-4v5h-5v-5h-5v-4"/>
+      </svg>
+      <h1>A private page</h1>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="error" required>
+      <p id="error" role="alert">{{ERROR}}</p>
+      <button class="primary" type="submit">Unlock</button>
+    </form>
+  </main>
+</body>
+</html>
